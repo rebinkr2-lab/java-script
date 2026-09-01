@@ -7,4 +7,4 @@ function checkDivisibleBy5(num) {
 }
 
 console.log(checkDivisibleBy5(20));
-console.log(checkDivisibleBy5(13));
+console.log(checkDivisibleBy5(17));

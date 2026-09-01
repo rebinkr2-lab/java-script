@@ -1,20 +1,20 @@
-// object literals
-let user={
-    name:"aji",
-    email:"aji@gamil.com",
-    age:22
-}
-console.log(user);
+// // object literals
+// let user={
+//     name:"aji",
+//     email:"aji@gamil.com",
+//     age:22
+// }
+// console.log(user);
 
-// object constructor
-let user2= new Object()
-user2.name="abhi";
-user2.age=20;
-console.log(user2);
+// // object constructor
+// let user2= new Object()
+// user2.name="abhi";
+// user2.age=20;
+// console.log(user2);
 
-// accessing obect properties
-// dot notation
-// bracket notation
+// // accessing obect properties
+// // dot notation
+// // bracket notation
 
 let user={
     name:"aji",
