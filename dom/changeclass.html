@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .oldbox{
+            height: 40px;
+            width: 50px;
+            background-color: aqua;
+        }
+        .newbox{
+            height: 40px;
+            width: 50px;
+            background-color: rgb(255, 149, 0);
+        }
+    </style>
+</head>
+<body>
+    <!-- className -->
+     <!-- <div id="box" class="oldbox"></div> 
+     <script>
+        let el=document.getElementById("box")
+        console.log(el.className);
+        el.className="newbox"
+        console.log(el.className);
+     </script> -->
+
+<!-- classlist add and remove -->
+     <!-- <div id="box" class="oldbox"></div> 
+     <script>
+        let el=document.getElementById("box")
+        el.classList.add("newbox")
+        console.log(el.className);
+        el.classList.remove("oldbox")
+     </script> -->
+
+     <!-- classList.toggle -->
+           <div id="box" class="oldbox"></div>
+
+           <script>
+            let el=document.getElementById("box")
+            el.classList.toggle("newbox")
+             el.classList.toggle("newbox")
+           </script>
+</body>
+</html>
